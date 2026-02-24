@@ -1,0 +1,2891 @@
+
+> backend@1.0.0 start
+> node src/server.js
+
+[dotenv@17.2.4] injecting env (7) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+[dotenv@17.2.4] injecting env (0) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+(node:668056) [MONGOOSE] Warning: Duplicate schema index on {"ticketId":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:668056) [MONGOOSE] Warning: Duplicate schema index on {"participantId":1,"eventId":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+✅ MongoDB connected
+✅ Server running on http://localhost:5000
+📝 Environment: development
+❌ Email transporter error: Missing credentials for "PLAIN"
+⚠️  Email notifications will be disabled. Please configure SMTP settings.
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOGMzNWQwMTk3NGYxNDkxZTIwZWYiLCJlbWFpbCI6InJhbmRvbUBpaWl0LmFjLmluIiwicm9sZSI6Ik9SR0FOSVpFUiIsImlhdCI6MTc3MTkzNjA5OSwiZXhwIjoxNzcyNTQwODk5fQ.uhqOlR1s17fl0lgNlXtvBpB2dSKOAjKqrA9MuwmHCes',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"3d5-exxb8rd1QFX1OiXLOorAcK+BEtY"'
+}
+Body: undefined
+========================
+
+GET /api/events/organizer
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer
+URL: /api/events/organizer
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOGMzNWQwMTk3NGYxNDkxZTIwZWYiLCJlbWFpbCI6InJhbmRvbUBpaWl0LmFjLmluIiwicm9sZSI6Ik9SR0FOSVpFUiIsImlhdCI6MTc3MTkzNjA5OSwiZXhwIjoxNzcyNTQwODk5fQ.uhqOlR1s17fl0lgNlXtvBpB2dSKOAjKqrA9MuwmHCes',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+GET /api/events/organizer
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer
+URL: /api/events/organizer
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOGMzNWQwMTk3NGYxNDkxZTIwZWYiLCJlbWFpbCI6InJhbmRvbUBpaWl0LmFjLmluIiwicm9sZSI6Ik9SR0FOSVpFUiIsImlhdCI6MTc3MTkzNjA5OSwiZXhwIjoxNzcyNTQwODk5fQ.uhqOlR1s17fl0lgNlXtvBpB2dSKOAjKqrA9MuwmHCes',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+Error: CastError: Cast to ObjectId failed for value "organizer" (type string) at path "_id" for model "Event"
+    at SchemaObjectId.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1280:12)
+    at SchemaType.castForQuery (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1706:17)
+    at cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast.js:386:32)
+    at Query.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:5050:12)
+    at Query._castConditions (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._findOne (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2714:8)
+    at model.Query.exec (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:4662:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getEventById (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/src/controllers/event.controller.js:195:19) {
+  stringValue: '"organizer"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'organizer',
+  path: '_id',
+  reason: BSONError: input must be a 24 character hex string, 12 byte Uint8Array, or an integer
+      at new ObjectId (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/bson/lib/bson.cjs:2636:23)
+      at castObjectId (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at SchemaObjectId.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schema/objectId.js:251:12)
+      at SchemaType.applySetters (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1280:12)
+      at SchemaType.castForQuery (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1706:17)
+      at cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast.js:386:32)
+      at Query.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:5050:12)
+      at Query._castConditions (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2374:10)
+      at model.Query._findOne (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2714:8)
+      at model.Query.exec (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:4662:80),
+  valueType: 'string'
+}
+Error: CastError: Cast to ObjectId failed for value "organizer" (type string) at path "_id" for model "Event"
+    at SchemaObjectId.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1280:12)
+    at SchemaType.castForQuery (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1706:17)
+    at cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast.js:386:32)
+    at Query.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:5050:12)
+    at Query._castConditions (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._findOne (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2714:8)
+    at model.Query.exec (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:4662:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getEventById (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/src/controllers/event.controller.js:195:19) {
+  stringValue: '"organizer"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'organizer',
+  path: '_id',
+  reason: BSONError: input must be a 24 character hex string, 12 byte Uint8Array, or an integer
+      at new ObjectId (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/bson/lib/bson.cjs:2636:23)
+      at castObjectId (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at SchemaObjectId.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schema/objectId.js:251:12)
+      at SchemaType.applySetters (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1280:12)
+      at SchemaType.castForQuery (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1706:17)
+      at cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast.js:386:32)
+      at Query.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:5050:12)
+      at Query._castConditions (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2374:10)
+      at model.Query._findOne (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2714:8)
+      at model.Query.exec (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:4662:80),
+  valueType: 'string'
+}
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOGMzNWQwMTk3NGYxNDkxZTIwZWYiLCJlbWFpbCI6InJhbmRvbUBpaWl0LmFjLmluIiwicm9sZSI6Ik9SR0FOSVpFUiIsImlhdCI6MTc3MTkzNjA5OSwiZXhwIjoxNzcyNTQwODk5fQ.uhqOlR1s17fl0lgNlXtvBpB2dSKOAjKqrA9MuwmHCes',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"3d5-exxb8rd1QFX1OiXLOorAcK+BEtY"'
+}
+Body: undefined
+========================
+
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOGMzNWQwMTk3NGYxNDkxZTIwZWYiLCJlbWFpbCI6InJhbmRvbUBpaWl0LmFjLmluIiwicm9sZSI6Ik9SR0FOSVpFUiIsImlhdCI6MTc3MTkzNjA5OSwiZXhwIjoxNzcyNTQwODk5fQ.uhqOlR1s17fl0lgNlXtvBpB2dSKOAjKqrA9MuwmHCes',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+PATCH /api/events/699d994ad01974f1491e21d7/publish
+
+=== INCOMING REQUEST ===
+Method: PATCH
+Path: /api/events/699d994ad01974f1491e21d7/publish
+URL: /api/events/699d994ad01974f1491e21d7/publish
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOGMzNWQwMTk3NGYxNDkxZTIwZWYiLCJlbWFpbCI6InJhbmRvbUBpaWl0LmFjLmluIiwicm9sZSI6Ik9SR0FOSVpFUiIsImlhdCI6MTc3MTkzNjA5OSwiZXhwIjoxNzcyNTQwODk5fQ.uhqOlR1s17fl0lgNlXtvBpB2dSKOAjKqrA9MuwmHCes',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+=== PUBLISH EVENT ===
+Event ID: 699d994ad01974f1491e21d7
+User: {
+  userId: new ObjectId('699d8c35d01974f1491e20ef'),
+  email: 'random@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: ramdom1
+Event organizer (raw): new ObjectId('699d8c35d01974f1491e20ef')
+Event organizer (toString): 699d8c35d01974f1491e20ef
+Requesting user (raw): new ObjectId('699d8c35d01974f1491e20ef')
+Requesting user type: object
+Requesting user constructor: ObjectId
+Comparing (strings):
+  eventOrganizerStr: 699d8c35d01974f1491e20ef
+  requestingUserStr: 699d8c35d01974f1491e20ef
+  Are they equal? true
+✅ Publishing event...
+✅ Event published successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOGMzNWQwMTk3NGYxNDkxZTIwZWYiLCJlbWFpbCI6InJhbmRvbUBpaWl0LmFjLmluIiwicm9sZSI6Ik9SR0FOSVpFUiIsImlhdCI6MTc3MTkzNjA5OSwiZXhwIjoxNzcyNTQwODk5fQ.uhqOlR1s17fl0lgNlXtvBpB2dSKOAjKqrA9MuwmHCes',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"3d5-exxb8rd1QFX1OiXLOorAcK+BEtY"'
+}
+Body: undefined
+========================
+
+GET /api/events/organizer
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer
+URL: /api/events/organizer
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOGMzNWQwMTk3NGYxNDkxZTIwZWYiLCJlbWFpbCI6InJhbmRvbUBpaWl0LmFjLmluIiwicm9sZSI6Ik9SR0FOSVpFUiIsImlhdCI6MTc3MTkzNjA5OSwiZXhwIjoxNzcyNTQwODk5fQ.uhqOlR1s17fl0lgNlXtvBpB2dSKOAjKqrA9MuwmHCes',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+GET /api/events/organizer
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer
+URL: /api/events/organizer
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOGMzNWQwMTk3NGYxNDkxZTIwZWYiLCJlbWFpbCI6InJhbmRvbUBpaWl0LmFjLmluIiwicm9sZSI6Ik9SR0FOSVpFUiIsImlhdCI6MTc3MTkzNjA5OSwiZXhwIjoxNzcyNTQwODk5fQ.uhqOlR1s17fl0lgNlXtvBpB2dSKOAjKqrA9MuwmHCes',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+Error: CastError: Cast to ObjectId failed for value "organizer" (type string) at path "_id" for model "Event"
+    at SchemaObjectId.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1280:12)
+    at SchemaType.castForQuery (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1706:17)
+    at cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast.js:386:32)
+    at Query.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:5050:12)
+    at Query._castConditions (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._findOne (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2714:8)
+    at model.Query.exec (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:4662:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getEventById (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/src/controllers/event.controller.js:195:19) {
+  stringValue: '"organizer"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'organizer',
+  path: '_id',
+  reason: BSONError: input must be a 24 character hex string, 12 byte Uint8Array, or an integer
+      at new ObjectId (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/bson/lib/bson.cjs:2636:23)
+      at castObjectId (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at SchemaObjectId.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schema/objectId.js:251:12)
+      at SchemaType.applySetters (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1280:12)
+      at SchemaType.castForQuery (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1706:17)
+      at cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast.js:386:32)
+      at Query.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:5050:12)
+      at Query._castConditions (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2374:10)
+      at model.Query._findOne (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2714:8)
+      at model.Query.exec (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:4662:80),
+  valueType: 'string'
+}
+Error: CastError: Cast to ObjectId failed for value "organizer" (type string) at path "_id" for model "Event"
+    at SchemaObjectId.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1280:12)
+    at SchemaType.castForQuery (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1706:17)
+    at cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast.js:386:32)
+    at Query.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:5050:12)
+    at Query._castConditions (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._findOne (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2714:8)
+    at model.Query.exec (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:4662:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getEventById (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/src/controllers/event.controller.js:195:19) {
+  stringValue: '"organizer"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'organizer',
+  path: '_id',
+  reason: BSONError: input must be a 24 character hex string, 12 byte Uint8Array, or an integer
+      at new ObjectId (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/bson/lib/bson.cjs:2636:23)
+      at castObjectId (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at SchemaObjectId.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schema/objectId.js:251:12)
+      at SchemaType.applySetters (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1280:12)
+      at SchemaType.castForQuery (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1706:17)
+      at cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast.js:386:32)
+      at Query.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:5050:12)
+      at Query._castConditions (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2374:10)
+      at model.Query._findOne (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2714:8)
+      at model.Query.exec (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:4662:80),
+  valueType: 'string'
+}
+POST /api/auth/login
+
+=== INCOMING REQUEST ===
+Method: POST
+Path: /api/auth/login
+URL: /api/auth/login
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  'content-type': 'application/json',
+  'content-length': '57',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: { email: 'techclub@iiit.ac.in', password: 'Techclub@123' }
+========================
+
+GET /api/events/organizer
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer
+URL: /api/events/organizer
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+GET /api/events/organizer
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer
+URL: /api/events/organizer
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+Error: CastError: Cast to ObjectId failed for value "organizer" (type string) at path "_id" for model "Event"
+    at SchemaObjectId.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1280:12)
+    at SchemaType.castForQuery (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1706:17)
+    at cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast.js:386:32)
+    at Query.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:5050:12)
+    at Query._castConditions (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._findOne (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2714:8)
+    at model.Query.exec (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:4662:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getEventById (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/src/controllers/event.controller.js:195:19) {
+  stringValue: '"organizer"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'organizer',
+  path: '_id',
+  reason: BSONError: input must be a 24 character hex string, 12 byte Uint8Array, or an integer
+      at new ObjectId (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/bson/lib/bson.cjs:2636:23)
+      at castObjectId (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at SchemaObjectId.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schema/objectId.js:251:12)
+      at SchemaType.applySetters (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1280:12)
+      at SchemaType.castForQuery (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1706:17)
+      at cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast.js:386:32)
+      at Query.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:5050:12)
+      at Query._castConditions (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2374:10)
+      at model.Query._findOne (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2714:8)
+      at model.Query.exec (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:4662:80),
+  valueType: 'string'
+}
+Error: CastError: Cast to ObjectId failed for value "organizer" (type string) at path "_id" for model "Event"
+    at SchemaObjectId.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1280:12)
+    at SchemaType.castForQuery (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1706:17)
+    at cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast.js:386:32)
+    at Query.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:5050:12)
+    at Query._castConditions (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._findOne (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2714:8)
+    at model.Query.exec (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:4662:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getEventById (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/src/controllers/event.controller.js:195:19) {
+  stringValue: '"organizer"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'organizer',
+  path: '_id',
+  reason: BSONError: input must be a 24 character hex string, 12 byte Uint8Array, or an integer
+      at new ObjectId (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/bson/lib/bson.cjs:2636:23)
+      at castObjectId (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at SchemaObjectId.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schema/objectId.js:251:12)
+      at SchemaType.applySetters (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1280:12)
+      at SchemaType.castForQuery (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1706:17)
+      at cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast.js:386:32)
+      at Query.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:5050:12)
+      at Query._castConditions (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2374:10)
+      at model.Query._findOne (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2714:8)
+      at model.Query.exec (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:4662:80),
+  valueType: 'string'
+}
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"3d8-AyyBSuxxdZUmYisIFTuHpwVpIqs"'
+}
+Body: undefined
+========================
+
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+PATCH /api/events/699d83c27e511109602bf794/publish
+
+=== INCOMING REQUEST ===
+Method: PATCH
+Path: /api/events/699d83c27e511109602bf794/publish
+URL: /api/events/699d83c27e511109602bf794/publish
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+=== PUBLISH EVENT ===
+Event ID: 699d83c27e511109602bf794
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: hello
+Event organizer (raw): new ObjectId('699d37bdef99ec9d24598229')
+Event organizer (toString): 699d37bdef99ec9d24598229
+Requesting user (raw): new ObjectId('699d37bdef99ec9d24598229')
+Requesting user type: object
+Requesting user constructor: ObjectId
+Comparing (strings):
+  eventOrganizerStr: 699d37bdef99ec9d24598229
+  requestingUserStr: 699d37bdef99ec9d24598229
+  Are they equal? true
+✅ Publishing event...
+✅ Event published successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"52b9-GKtPJltQHrpmclhSK0O5n+2LDEE"'
+}
+Body: undefined
+========================
+
+PATCH /api/events/699d83b37e511109602bf791/publish
+
+=== INCOMING REQUEST ===
+Method: PATCH
+Path: /api/events/699d83b37e511109602bf791/publish
+URL: /api/events/699d83b37e511109602bf791/publish
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+=== PUBLISH EVENT ===
+Event ID: 699d83b37e511109602bf791
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: hello
+Event organizer (raw): new ObjectId('699d37bdef99ec9d24598229')
+Event organizer (toString): 699d37bdef99ec9d24598229
+Requesting user (raw): new ObjectId('699d37bdef99ec9d24598229')
+Requesting user type: object
+Requesting user constructor: ObjectId
+Comparing (strings):
+  eventOrganizerStr: 699d37bdef99ec9d24598229
+  requestingUserStr: 699d37bdef99ec9d24598229
+  Are they equal? true
+✅ Publishing event...
+✅ Event published successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"52bb-vCfWuX/9cAKf4AGEtFvdjHaSJbg"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d83c27e511109602bf794
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d83c27e511109602bf794
+URL: /api/events/699d83c27e511109602bf794
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d83c27e511109602bf794
+=== DELETE EVENT ===
+Event ID: 699d83c27e511109602bf794
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: hello Status: PUBLISHED
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+❌ Cannot delete - event is PUBLISHED and user is not admin
+DELETE /api/events/699d61c37e511109602bf72b
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d61c37e511109602bf72b
+URL: /api/events/699d61c37e511109602bf72b
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d61c37e511109602bf72b
+=== DELETE EVENT ===
+Event ID: 699d61c37e511109602bf72b
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"52be-ULZ//WiynIlEOQbL16aIvKsX+TU"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d3c92ef99ec9d2459824e
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d3c92ef99ec9d2459824e
+URL: /api/events/699d3c92ef99ec9d2459824e
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d3c92ef99ec9d2459824e
+=== DELETE EVENT ===
+Event ID: 699d3c92ef99ec9d2459824e
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"4f7c-bRuAuxWehsJ2HstLVOqV0S8kwCY"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d61837e511109602bf728
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d61837e511109602bf728
+URL: /api/events/699d61837e511109602bf728
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d61837e511109602bf728
+=== DELETE EVENT ===
+Event ID: 699d61837e511109602bf728
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"4be4-ifcC+Jwrclk3Hs8eZlc50eRsrtk"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d5e737e511109602bf725
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d5e737e511109602bf725
+URL: /api/events/699d5e737e511109602bf725
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d5e737e511109602bf725
+=== DELETE EVENT ===
+Event ID: 699d5e737e511109602bf725
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"4896-TOlC6bed0QaWn9bPkSjkxV72ez4"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d5a1f7e511109602bf722
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d5a1f7e511109602bf722
+URL: /api/events/699d5a1f7e511109602bf722
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d5a1f7e511109602bf722
+=== DELETE EVENT ===
+Event ID: 699d5a1f7e511109602bf722
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"4548-9bJd+qkIB0aml9Ug0rB6QQC5sFg"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d58027e511109602bf71f
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d58027e511109602bf71f
+URL: /api/events/699d58027e511109602bf71f
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d58027e511109602bf71f
+=== DELETE EVENT ===
+Event ID: 699d58027e511109602bf71f
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"41fa-1c84OgIJ1/3N2bRbEpha+xfF5AI"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d57087e511109602bf717
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d57087e511109602bf717
+URL: /api/events/699d57087e511109602bf717
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d57087e511109602bf717
+=== DELETE EVENT ===
+Event ID: 699d57087e511109602bf717
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"3eac-PsQ6zm/OB0cYwbv034ryNkyWnJU"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d564d7e511109602bf714
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d564d7e511109602bf714
+URL: /api/events/699d564d7e511109602bf714
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d564d7e511109602bf714
+=== DELETE EVENT ===
+Event ID: 699d564d7e511109602bf714
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"3b5e-6Koyxhy0Rhaoc/KcoS2LhQh8Kgw"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d55e67e511109602bf711
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d55e67e511109602bf711
+URL: /api/events/699d55e67e511109602bf711
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d55e67e511109602bf711
+=== DELETE EVENT ===
+Event ID: 699d55e67e511109602bf711
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"3810-4c4vzXKHtcD4qE6OPCj3UnJpo6E"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d547488b4e6bcfbcdd397
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d547488b4e6bcfbcdd397
+URL: /api/events/699d547488b4e6bcfbcdd397
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d547488b4e6bcfbcdd397
+=== DELETE EVENT ===
+Event ID: 699d547488b4e6bcfbcdd397
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"34c2-dfPo7qyTXTperMS/pNjxM3x+6DU"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d524688b4e6bcfbcdd38f
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d524688b4e6bcfbcdd38f
+URL: /api/events/699d524688b4e6bcfbcdd38f
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d524688b4e6bcfbcdd38f
+=== DELETE EVENT ===
+Event ID: 699d524688b4e6bcfbcdd38f
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"3175-+3TVtCxrq5UulUYKGMCfqF1aHBY"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d521a88b4e6bcfbcdd38c
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d521a88b4e6bcfbcdd38c
+URL: /api/events/699d521a88b4e6bcfbcdd38c
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d521a88b4e6bcfbcdd38c
+=== DELETE EVENT ===
+Event ID: 699d521a88b4e6bcfbcdd38c
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"2e27-PMDRZ2kY///4UURZef4pk6kHtDU"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d511388b4e6bcfbcdd385
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d511388b4e6bcfbcdd385
+URL: /api/events/699d511388b4e6bcfbcdd385
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d511388b4e6bcfbcdd385
+=== DELETE EVENT ===
+Event ID: 699d511388b4e6bcfbcdd385
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"2ad9-/Chw2LBEyEMXXXnxgr0PZP15ReY"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d4d4e88b4e6bcfbcdd382
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d4d4e88b4e6bcfbcdd382
+URL: /api/events/699d4d4e88b4e6bcfbcdd382
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d4d4e88b4e6bcfbcdd382
+=== DELETE EVENT ===
+Event ID: 699d4d4e88b4e6bcfbcdd382
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"278b-bnMRAk8pHDib/zMW1+nf6/j456A"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d4cd988b4e6bcfbcdd37f
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d4cd988b4e6bcfbcdd37f
+URL: /api/events/699d4cd988b4e6bcfbcdd37f
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d4cd988b4e6bcfbcdd37f
+=== DELETE EVENT ===
+Event ID: 699d4cd988b4e6bcfbcdd37f
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"243d-yD7LxfnThuqlYbOQ54e6VVcOjKQ"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d4cd488b4e6bcfbcdd37c
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d4cd488b4e6bcfbcdd37c
+URL: /api/events/699d4cd488b4e6bcfbcdd37c
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d4cd488b4e6bcfbcdd37c
+=== DELETE EVENT ===
+Event ID: 699d4cd488b4e6bcfbcdd37c
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"2081-28WL4Fae5BCsqrO7MC0bA3+hxxY"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d496888b4e6bcfbcdd379
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d496888b4e6bcfbcdd379
+URL: /api/events/699d496888b4e6bcfbcdd379
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d496888b4e6bcfbcdd379
+=== DELETE EVENT ===
+Event ID: 699d496888b4e6bcfbcdd379
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"1cc6-owMHYYDyDBxe178tM+GXSPnqYgg"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d474088b4e6bcfbcdd376
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d474088b4e6bcfbcdd376
+URL: /api/events/699d474088b4e6bcfbcdd376
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d474088b4e6bcfbcdd376
+=== DELETE EVENT ===
+Event ID: 699d474088b4e6bcfbcdd376
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"190b-xOmFEcCNcCzT8bAGE/NOgReDBos"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d455b88b4e6bcfbcdd373
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d455b88b4e6bcfbcdd373
+URL: /api/events/699d455b88b4e6bcfbcdd373
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d455b88b4e6bcfbcdd373
+=== DELETE EVENT ===
+Event ID: 699d455b88b4e6bcfbcdd373
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"1550-OKK/PX2GjbJJgdVWR5RG58TD1dA"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d44ba88b4e6bcfbcdd370
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d44ba88b4e6bcfbcdd370
+URL: /api/events/699d44ba88b4e6bcfbcdd370
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d44ba88b4e6bcfbcdd370
+=== DELETE EVENT ===
+Event ID: 699d44ba88b4e6bcfbcdd370
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"11b4-AZ8aPVMFJvNd++Rh5FGdLYWCE8g"'
+}
+Body: undefined
+========================
+
+DELETE /api/events/699d449d88b4e6bcfbcdd36d
+
+=== INCOMING REQUEST ===
+Method: DELETE
+Path: /api/events/699d449d88b4e6bcfbcdd36d
+URL: /api/events/699d449d88b4e6bcfbcdd36d
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+🔴 DELETE ROUTE HIT - Event ID: 699d449d88b4e6bcfbcdd36d
+=== DELETE EVENT ===
+Event ID: 699d449d88b4e6bcfbcdd36d
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development Status: DRAFT
+Event organizer: 699d37bdef99ec9d24598229
+Requesting user: new ObjectId('699d37bdef99ec9d24598229')
+req.user.userId type: object
+req.user.userId value: 699d37bdef99ec9d24598229
+Comparing: 699d37bdef99ec9d24598229 === 699d37bdef99ec9d24598229
+Are they equal? true
+✅ Deleting event...
+✅ Event deleted successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"e18-bfEiLc/J7Tv1qUjk/4aKdZhhuy4"'
+}
+Body: undefined
+========================
+
+PATCH /api/events/699d3c9eef99ec9d24598251/publish
+
+=== INCOMING REQUEST ===
+Method: PATCH
+Path: /api/events/699d3c9eef99ec9d24598251/publish
+URL: /api/events/699d3c9eef99ec9d24598251/publish
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: undefined
+========================
+
+=== PUBLISH EVENT ===
+Event ID: 699d3c9eef99ec9d24598251
+User: {
+  userId: new ObjectId('699d37bdef99ec9d24598229'),
+  email: 'techclub@iiit.ac.in',
+  role: 'ORGANIZER'
+}
+Event found: Introduction to Web Development
+Event organizer (raw): new ObjectId('699d37bdef99ec9d24598229')
+Event organizer (toString): 699d37bdef99ec9d24598229
+Requesting user (raw): new ObjectId('699d37bdef99ec9d24598229')
+Requesting user type: object
+Requesting user constructor: ObjectId
+Comparing (strings):
+  eventOrganizerStr: 699d37bdef99ec9d24598229
+  requestingUserStr: 699d37bdef99ec9d24598229
+  Are they equal? true
+✅ Publishing event...
+✅ Event published successfully!
+GET /api/events/organizer/dashboard
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer/dashboard
+URL: /api/events/organizer/dashboard
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"a7c-58yWyCr4+QnOiTAn0SWEc//Ssws"'
+}
+Body: undefined
+========================
+
+GET /api/events/organizer
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer
+URL: /api/events/organizer
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+GET /api/events/organizer
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/events/organizer
+URL: /api/events/organizer
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkMzdiZGVmOTllYzlkMjQ1OTgyMjkiLCJlbWFpbCI6InRlY2hjbHViQGlpaXQuYWMuaW4iLCJyb2xlIjoiT1JHQU5JWkVSIiwiaWF0IjoxNzcxOTM3MDA4LCJleHAiOjE3NzI1NDE4MDh9.eo2xqqFFlTST2tLIrYQvkOfJ_Y2wfj61KvgQKc9rtYQ',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+Error: CastError: Cast to ObjectId failed for value "organizer" (type string) at path "_id" for model "Event"
+    at SchemaObjectId.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1280:12)
+    at SchemaType.castForQuery (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1706:17)
+    at cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast.js:386:32)
+    at Query.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:5050:12)
+    at Query._castConditions (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._findOne (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2714:8)
+    at model.Query.exec (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:4662:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getEventById (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/src/controllers/event.controller.js:195:19) {
+  stringValue: '"organizer"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'organizer',
+  path: '_id',
+  reason: BSONError: input must be a 24 character hex string, 12 byte Uint8Array, or an integer
+      at new ObjectId (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/bson/lib/bson.cjs:2636:23)
+      at castObjectId (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at SchemaObjectId.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schema/objectId.js:251:12)
+      at SchemaType.applySetters (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1280:12)
+      at SchemaType.castForQuery (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1706:17)
+      at cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast.js:386:32)
+      at Query.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:5050:12)
+      at Query._castConditions (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2374:10)
+      at model.Query._findOne (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2714:8)
+      at model.Query.exec (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:4662:80),
+  valueType: 'string'
+}
+Error: CastError: Cast to ObjectId failed for value "organizer" (type string) at path "_id" for model "Event"
+    at SchemaObjectId.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schema/objectId.js:253:11)
+    at SchemaType.applySetters (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1280:12)
+    at SchemaType.castForQuery (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1706:17)
+    at cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast.js:386:32)
+    at Query.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:5050:12)
+    at Query._castConditions (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2374:10)
+    at model.Query._findOne (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2714:8)
+    at model.Query.exec (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:4662:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getEventById (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/src/controllers/event.controller.js:195:19) {
+  stringValue: '"organizer"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'organizer',
+  path: '_id',
+  reason: BSONError: input must be a 24 character hex string, 12 byte Uint8Array, or an integer
+      at new ObjectId (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/bson/lib/bson.cjs:2636:23)
+      at castObjectId (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at SchemaObjectId.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schema/objectId.js:251:12)
+      at SchemaType.applySetters (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1280:12)
+      at SchemaType.castForQuery (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/schemaType.js:1706:17)
+      at cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/cast.js:386:32)
+      at Query.cast (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:5050:12)
+      at Query._castConditions (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2374:10)
+      at model.Query._findOne (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:2714:8)
+      at model.Query.exec (/home/sree-chandana/IIITH/acads/sem4/DASS/EVM/backend/node_modules/mongoose/lib/query.js:4662:80),
+  valueType: 'string'
+}
+POST /api/auth/login
+
+=== INCOMING REQUEST ===
+Method: POST
+Path: /api/auth/login
+URL: /api/auth/login
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  'content-type': 'application/json',
+  'content-length': '66',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: { email: 'test-reg-participant@example.com', password: 'Test@123' }
+========================
+
+GET /api/registrations/my-registrations
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/registrations/my-registrations
+URL: /api/registrations/my-registrations
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlhZmRmZjJkN2U2ZTkyN2ZkYmFmMTQiLCJlbWFpbCI6InRlc3QtcmVnLXBhcnRpY2lwYW50QGV4YW1wbGUuY29tIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MTQwLCJleHAiOjE3NzI1NDE5NDB9.w2iH6dXLhr2ApIDYaYS7lHdnvbtbMRn25BwyjLj-JHU',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"14-hkiMJXdTDd3CmTzUZY8lCpgWgBk"'
+}
+Body: undefined
+========================
+
+GET /api/registrations/my-registrations
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/registrations/my-registrations
+URL: /api/registrations/my-registrations
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlhZmRmZjJkN2U2ZTkyN2ZkYmFmMTQiLCJlbWFpbCI6InRlc3QtcmVnLXBhcnRpY2lwYW50QGV4YW1wbGUuY29tIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MTQwLCJleHAiOjE3NzI1NDE5NDB9.w2iH6dXLhr2ApIDYaYS7lHdnvbtbMRn25BwyjLj-JHU',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"14-hkiMJXdTDd3CmTzUZY8lCpgWgBk"'
+}
+Body: undefined
+========================
+
+GET /api/api/events
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/api/events
+URL: /api/api/events
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlhZmRmZjJkN2U2ZTkyN2ZkYmFmMTQiLCJlbWFpbCI6InRlc3QtcmVnLXBhcnRpY2lwYW50QGV4YW1wbGUuY29tIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MTQwLCJleHAiOjE3NzI1NDE5NDB9.w2iH6dXLhr2ApIDYaYS7lHdnvbtbMRn25BwyjLj-JHU',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+GET /api/api/events
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/api/events
+URL: /api/api/events
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlhZmRmZjJkN2U2ZTkyN2ZkYmFmMTQiLCJlbWFpbCI6InRlc3QtcmVnLXBhcnRpY2lwYW50QGV4YW1wbGUuY29tIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MTQwLCJleHAiOjE3NzI1NDE5NDB9.w2iH6dXLhr2ApIDYaYS7lHdnvbtbMRn25BwyjLj-JHU',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+GET /api/registrations/my-registrations
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/registrations/my-registrations
+URL: /api/registrations/my-registrations
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlhZmRmZjJkN2U2ZTkyN2ZkYmFmMTQiLCJlbWFpbCI6InRlc3QtcmVnLXBhcnRpY2lwYW50QGV4YW1wbGUuY29tIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MTQwLCJleHAiOjE3NzI1NDE5NDB9.w2iH6dXLhr2ApIDYaYS7lHdnvbtbMRn25BwyjLj-JHU',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"14-hkiMJXdTDd3CmTzUZY8lCpgWgBk"'
+}
+Body: undefined
+========================
+
+GET /api/registrations/my-registrations
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/registrations/my-registrations
+URL: /api/registrations/my-registrations
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlhZmRmZjJkN2U2ZTkyN2ZkYmFmMTQiLCJlbWFpbCI6InRlc3QtcmVnLXBhcnRpY2lwYW50QGV4YW1wbGUuY29tIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MTQwLCJleHAiOjE3NzI1NDE5NDB9.w2iH6dXLhr2ApIDYaYS7lHdnvbtbMRn25BwyjLj-JHU',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+POST /api/auth/register
+
+=== INCOMING REQUEST ===
+Method: POST
+Path: /api/auth/register
+URL: /api/auth/register
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  'content-type': 'application/json',
+  'content-length': '201',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  priority: 'u=0'
+}
+Body: {
+  email: 'sreechandana.katta@students.iiit.ac.in',
+  password: 'Siri@reddy03122006',
+  firstName: 'Sree Chandana',
+  lastName: 'Katta',
+  contactNumber: '9603437180',
+  college: 'IIITH',
+  interests: [ 'sleeping' ]
+}
+========================
+
+GET /api/registrations/my-registrations
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/registrations/my-registrations
+URL: /api/registrations/my-registrations
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOWU0OGIzNjYyMmY0ZTg4Mjg0NjkiLCJlbWFpbCI6InNyZWVjaGFuZGFuYS5rYXR0YUBzdHVkZW50cy5paWl0LmFjLmluIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MzUzLCJleHAiOjE3NzI1NDIxNTN9.K-2CxaQ9iE7ur2jaxCx0bSXNBEWrYvF1tOJmDqdgx58',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"14-hkiMJXdTDd3CmTzUZY8lCpgWgBk"'
+}
+Body: undefined
+========================
+
+GET /api/registrations/my-registrations
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/registrations/my-registrations
+URL: /api/registrations/my-registrations
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOWU0OGIzNjYyMmY0ZTg4Mjg0NjkiLCJlbWFpbCI6InNyZWVjaGFuZGFuYS5rYXR0YUBzdHVkZW50cy5paWl0LmFjLmluIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MzUzLCJleHAiOjE3NzI1NDIxNTN9.K-2CxaQ9iE7ur2jaxCx0bSXNBEWrYvF1tOJmDqdgx58',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"14-hkiMJXdTDd3CmTzUZY8lCpgWgBk"'
+}
+Body: undefined
+========================
+
+GET /api/api/events
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/api/events
+URL: /api/api/events
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOWU0OGIzNjYyMmY0ZTg4Mjg0NjkiLCJlbWFpbCI6InNyZWVjaGFuZGFuYS5rYXR0YUBzdHVkZW50cy5paWl0LmFjLmluIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MzUzLCJleHAiOjE3NzI1NDIxNTN9.K-2CxaQ9iE7ur2jaxCx0bSXNBEWrYvF1tOJmDqdgx58',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+GET /api/api/events
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/api/events
+URL: /api/api/events
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOWU0OGIzNjYyMmY0ZTg4Mjg0NjkiLCJlbWFpbCI6InNyZWVjaGFuZGFuYS5rYXR0YUBzdHVkZW50cy5paWl0LmFjLmluIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MzUzLCJleHAiOjE3NzI1NDIxNTN9.K-2CxaQ9iE7ur2jaxCx0bSXNBEWrYvF1tOJmDqdgx58',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+GET /api/registrations/my-registrations
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/registrations/my-registrations
+URL: /api/registrations/my-registrations
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOWU0OGIzNjYyMmY0ZTg4Mjg0NjkiLCJlbWFpbCI6InNyZWVjaGFuZGFuYS5rYXR0YUBzdHVkZW50cy5paWl0LmFjLmluIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MzUzLCJleHAiOjE3NzI1NDIxNTN9.K-2CxaQ9iE7ur2jaxCx0bSXNBEWrYvF1tOJmDqdgx58',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"14-hkiMJXdTDd3CmTzUZY8lCpgWgBk"'
+}
+Body: undefined
+========================
+
+GET /api/registrations/my-registrations
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/registrations/my-registrations
+URL: /api/registrations/my-registrations
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOWU0OGIzNjYyMmY0ZTg4Mjg0NjkiLCJlbWFpbCI6InNyZWVjaGFuZGFuYS5rYXR0YUBzdHVkZW50cy5paWl0LmFjLmluIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MzUzLCJleHAiOjE3NzI1NDIxNTN9.K-2CxaQ9iE7ur2jaxCx0bSXNBEWrYvF1tOJmDqdgx58',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+GET /api/registrations/my-registrations
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/registrations/my-registrations
+URL: /api/registrations/my-registrations
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOWU0OGIzNjYyMmY0ZTg4Mjg0NjkiLCJlbWFpbCI6InNyZWVjaGFuZGFuYS5rYXR0YUBzdHVkZW50cy5paWl0LmFjLmluIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MzUzLCJleHAiOjE3NzI1NDIxNTN9.K-2CxaQ9iE7ur2jaxCx0bSXNBEWrYvF1tOJmDqdgx58',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"14-hkiMJXdTDd3CmTzUZY8lCpgWgBk"'
+}
+Body: undefined
+========================
+
+GET /api/registrations/my-registrations
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/registrations/my-registrations
+URL: /api/registrations/my-registrations
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOWU0OGIzNjYyMmY0ZTg4Mjg0NjkiLCJlbWFpbCI6InNyZWVjaGFuZGFuYS5rYXR0YUBzdHVkZW50cy5paWl0LmFjLmluIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MzUzLCJleHAiOjE3NzI1NDIxNTN9.K-2CxaQ9iE7ur2jaxCx0bSXNBEWrYvF1tOJmDqdgx58',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+GET /api/registrations/my-registrations
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/registrations/my-registrations
+URL: /api/registrations/my-registrations
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOWU0OGIzNjYyMmY0ZTg4Mjg0NjkiLCJlbWFpbCI6InNyZWVjaGFuZGFuYS5rYXR0YUBzdHVkZW50cy5paWl0LmFjLmluIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MzUzLCJleHAiOjE3NzI1NDIxNTN9.K-2CxaQ9iE7ur2jaxCx0bSXNBEWrYvF1tOJmDqdgx58',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"14-hkiMJXdTDd3CmTzUZY8lCpgWgBk"'
+}
+Body: undefined
+========================
+
+GET /api/registrations/my-registrations
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/registrations/my-registrations
+URL: /api/registrations/my-registrations
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOWU0OGIzNjYyMmY0ZTg4Mjg0NjkiLCJlbWFpbCI6InNyZWVjaGFuZGFuYS5rYXR0YUBzdHVkZW50cy5paWl0LmFjLmluIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MzUzLCJleHAiOjE3NzI1NDIxNTN9.K-2CxaQ9iE7ur2jaxCx0bSXNBEWrYvF1tOJmDqdgx58',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+GET /api/registrations/my-registrations
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/registrations/my-registrations
+URL: /api/registrations/my-registrations
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOWU0OGIzNjYyMmY0ZTg4Mjg0NjkiLCJlbWFpbCI6InNyZWVjaGFuZGFuYS5rYXR0YUBzdHVkZW50cy5paWl0LmFjLmluIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MzUzLCJleHAiOjE3NzI1NDIxNTN9.K-2CxaQ9iE7ur2jaxCx0bSXNBEWrYvF1tOJmDqdgx58',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"14-hkiMJXdTDd3CmTzUZY8lCpgWgBk"'
+}
+Body: undefined
+========================
+
+GET /api/registrations/my-registrations
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/registrations/my-registrations
+URL: /api/registrations/my-registrations
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOWU0OGIzNjYyMmY0ZTg4Mjg0NjkiLCJlbWFpbCI6InNyZWVjaGFuZGFuYS5rYXR0YUBzdHVkZW50cy5paWl0LmFjLmluIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MzUzLCJleHAiOjE3NzI1NDIxNTN9.K-2CxaQ9iE7ur2jaxCx0bSXNBEWrYvF1tOJmDqdgx58',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+GET /api/registrations/my-registrations
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/registrations/my-registrations
+URL: /api/registrations/my-registrations
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOWU0OGIzNjYyMmY0ZTg4Mjg0NjkiLCJlbWFpbCI6InNyZWVjaGFuZGFuYS5rYXR0YUBzdHVkZW50cy5paWl0LmFjLmluIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MzUzLCJleHAiOjE3NzI1NDIxNTN9.K-2CxaQ9iE7ur2jaxCx0bSXNBEWrYvF1tOJmDqdgx58',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"14-hkiMJXdTDd3CmTzUZY8lCpgWgBk"'
+}
+Body: undefined
+========================
+
+GET /api/registrations/my-registrations
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/registrations/my-registrations
+URL: /api/registrations/my-registrations
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOWU0OGIzNjYyMmY0ZTg4Mjg0NjkiLCJlbWFpbCI6InNyZWVjaGFuZGFuYS5rYXR0YUBzdHVkZW50cy5paWl0LmFjLmluIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MzUzLCJleHAiOjE3NzI1NDIxNTN9.K-2CxaQ9iE7ur2jaxCx0bSXNBEWrYvF1tOJmDqdgx58',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+GET /api/registrations/my-registrations
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/registrations/my-registrations
+URL: /api/registrations/my-registrations
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOWU0OGIzNjYyMmY0ZTg4Mjg0NjkiLCJlbWFpbCI6InNyZWVjaGFuZGFuYS5rYXR0YUBzdHVkZW50cy5paWl0LmFjLmluIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MzUzLCJleHAiOjE3NzI1NDIxNTN9.K-2CxaQ9iE7ur2jaxCx0bSXNBEWrYvF1tOJmDqdgx58',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"14-hkiMJXdTDd3CmTzUZY8lCpgWgBk"'
+}
+Body: undefined
+========================
+
+GET /api/api/participants/organizers
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/api/participants/organizers
+URL: /api/api/participants/organizers
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOWU0OGIzNjYyMmY0ZTg4Mjg0NjkiLCJlbWFpbCI6InNyZWVjaGFuZGFuYS5rYXR0YUBzdHVkZW50cy5paWl0LmFjLmluIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MzUzLCJleHAiOjE3NzI1NDIxNTN9.K-2CxaQ9iE7ur2jaxCx0bSXNBEWrYvF1tOJmDqdgx58',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+GET /api/api/participants/organizers
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/api/participants/organizers
+URL: /api/api/participants/organizers
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOWU0OGIzNjYyMmY0ZTg4Mjg0NjkiLCJlbWFpbCI6InNyZWVjaGFuZGFuYS5rYXR0YUBzdHVkZW50cy5paWl0LmFjLmluIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MzUzLCJleHAiOjE3NzI1NDIxNTN9.K-2CxaQ9iE7ur2jaxCx0bSXNBEWrYvF1tOJmDqdgx58',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+GET /api/registrations/my-registrations
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/registrations/my-registrations
+URL: /api/registrations/my-registrations
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOWU0OGIzNjYyMmY0ZTg4Mjg0NjkiLCJlbWFpbCI6InNyZWVjaGFuZGFuYS5rYXR0YUBzdHVkZW50cy5paWl0LmFjLmluIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MzUzLCJleHAiOjE3NzI1NDIxNTN9.K-2CxaQ9iE7ur2jaxCx0bSXNBEWrYvF1tOJmDqdgx58',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site'
+}
+Body: undefined
+========================
+
+GET /api/registrations/my-registrations
+
+=== INCOMING REQUEST ===
+Method: GET
+Path: /api/registrations/my-registrations
+URL: /api/registrations/my-registrations
+Headers: {
+  host: 'localhost:5000',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0',
+  accept: 'application/json, text/plain, */*',
+  'accept-language': 'en-US,en;q=0.9',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTlkOWU0OGIzNjYyMmY0ZTg4Mjg0NjkiLCJlbWFpbCI6InNyZWVjaGFuZGFuYS5rYXR0YUBzdHVkZW50cy5paWl0LmFjLmluIiwicm9sZSI6IlBBUlRJQ0lQQU5UIiwiaWF0IjoxNzcxOTM3MzUzLCJleHAiOjE3NzI1NDIxNTN9.K-2CxaQ9iE7ur2jaxCx0bSXNBEWrYvF1tOJmDqdgx58',
+  origin: 'http://localhost:3000',
+  connection: 'keep-alive',
+  referer: 'http://localhost:3000/',
+  'sec-fetch-dest': 'empty',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-site',
+  'if-none-match': 'W/"14-hkiMJXdTDd3CmTzUZY8lCpgWgBk"'
+}
+Body: undefined
+========================
+
